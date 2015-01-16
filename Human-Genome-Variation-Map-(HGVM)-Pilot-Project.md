@@ -20,3 +20,9 @@ She did not mirror the IMGT HLA contents ([which can be gotten here ](ftp://ftp.
 
 The project is developing the GA4GH API on the "graph" branch to represent the HGVM model of reference variation. See: https://github.com/ga4gh/schemas/tree/graph 
 
+##Relevant Publications
+
+Members of the group have been developing some theory and prototypes relevant to the pilot. These can be listed here (feel free to add).
+
+[Paten, Novak, Haussler paper describing approaches to constructing a reference structure](http://arxiv.org/pdf/1404.5010v1.pdf)
+
