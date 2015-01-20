@@ -26,3 +26,6 @@ Members of the group have been developing some theory and prototypes relevant to
 
 [Paten, Novak, Haussler paper describing approaches to constructing a reference structure](http://arxiv.org/pdf/1404.5010v1.pdf)
 
+[Novak, Rosen, Haussler, Paten paper describing mapping to a reference structure (only deals with string to string case, but concept generalises)]
+(http://arxiv.org/pdf/1501.04128v1.pdf)
+
