@@ -2,12 +2,13 @@ The HGVM Pilot project aims to create a draft reference structure that represent
 
 ## Pilot Test Data
 
-The project is starting with 4 pilot regions, which will be used to test approaches at a scale more tractable than the complete human genome. The test regions are:
+The project is starting with 5 pilot regions, which will be used to test approaches at a scale more tractable than the complete human genome. The test regions are:
 
 1. Major Histocompatibility Complex (7 alt haps)
 2. Killer Cell Immunoglobulin-Like Receptor (KIR) Gene Cluster (30 alt haps)
 3. Spinal Muscular Atrophy (SMA) locus (2 alt haps)
-4. BRCA1/BRCA2 locus 
+4. BRCA1 locus (plus LRG sequence)
+5. BRCA2 locus (plus LRG sequence)
 
 We are using the GRCh38 Human assembly, and are including available alternative haplotype sequences. [Nancy Ouyang at Curoverse has curated the sequences here](https://workbench.qr1hi.arvadosapi.com/collections/download/qr1hi-4zz18-7zk4muy5grnaqpv/4qji0cfumh25dttlwteo6rj2b83z2b8vz1l0rja3uzo82bf3s/)
 
