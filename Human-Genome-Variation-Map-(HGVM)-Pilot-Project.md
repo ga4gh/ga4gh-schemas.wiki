@@ -17,9 +17,31 @@ https://github.com/nouyang-curoverse/GA4GH_regions), the FASTA files are named b
 
 She did not mirror the IMGT HLA contents ([which can be gotten here ](ftp://ftp.ebi.ac.uk/pub/databases/ipd/imgt/hla/fasta/)), even though that was requested on the minutes from the DWG meeting, due to [their policy](https://www.ebi.ac.uk/ipd/imgt/hla/licence.html).
 
-## Graph API Branch
+## Structure of the pilot (evolving)
 
-The project is developing the GA4GH API on the "graph" branch to represent the HGVM model of reference variation. See: https://github.com/ga4gh/schemas/tree/graph 
+A [pull request](https://github.com/ga4gh/schemas/pull/238) describes the changes to the API that integrate a graph model of reference variation. The pull requests adds provisions to describe structural variations to the API for the first time, as well providing for a more general, and potentially cleaner model of (mono)-allelic variation. We anticipate this pull request being accepted very soon (proposed deadline is Friday 20th of January). 
+
+Currently the plan for the pilot has three parts. Signup for contributions is below. 
+
+1. An implementation of the GA4GH API including the graph pull request. This will develop on the [reference server implementation](https://github.com/ga4gh/server). This will be lead by the reference server team.
+
+2. The construction of a set of graph implementations, each represented by the GA4GH API. These will be provided by community members. Either the implementor can create their own implementation of the GA4GH API serving their graph, or they can use the reference server implementation developed by (1). A backend format to import the data into the reference server is forthcoming. 
+
+3. The construction of a set of analyses using the GA4GH APIs. This will be provided by members of the group. These may lead to further extension of the APIs.
+
+At the end of the pilot people who have made a contribution to any of these three areas will be included as authors on a marker paper describing the graphs, the implementations and assessments. We are seeking provisional (this is not a binding contract!) commitments to provide contributions to these three aspects (please add your name/group below with a brief description). A timeline is forthcoming. 
+
+##Graph Contributors
+
+* Team-UCSC (Adam Novak, Maciek Smuga-Otto, Benedict Paten, David Haussler). Will provide implementations for all pilot regions. Plans to provide 2 different implementations. One based upon the [Cactus multiple sequence aligner](https://github.com/glennhickey/progressiveCactus), and one based upon the [context-based mapping scheme](http://arxiv.org/pdf/1501.04128v1.pdf).
+
+##API Implementation Contributions
+
+* Reference-server team (Jerome Kelleher, Danny Colligan, Maciek Smuga-Otto, et al.)
+
+##Analysis Contributors 
+
+* Team-UCSC - a comparison of the underlying alignments of the sequences composed within the reference graph. 
 
 ##Relevant Publications
 
@@ -29,4 +51,3 @@ Members of the group have been developing some theory and prototypes relevant to
 
 [Novak, Rosen, Haussler, Paten paper describing mapping to a reference structure (only deals with string to string case, but concept generalises)]
 (http://arxiv.org/pdf/1501.04128v1.pdf)
-
