@@ -36,7 +36,7 @@ At the end of the pilot people who have made a contribution to any of these thre
 * Team-UCSC (Adam Novak, Maciek Smuga-Otto, Benedict Paten, David Haussler). Will provide implementations for all pilot regions. Plans to provide 2 different implementations. One based upon the [Cactus multiple sequence aligner](https://github.com/glennhickey/progressiveCactus), and one based upon the [context-based mapping scheme](http://arxiv.org/pdf/1501.04128v1.pdf).
 * Team-Hinx - (Erik Garrison @Sanger) Will provide implementations for all pilot regions using the variation graph assembler/aligner [vg](https://github.com/ekg/vg).
 * Team-BDG - (Frank Nothaft @ Berkeley) will provide implementations for parts 2,3 for all pilot regions using the [avocado](https://github.com/bigdatagenomics/avocado) assembler.
-* Team-Oxford - (Phelim Bradley, Zamin Iqbal, Jerome Kelleher, Sorina Maciuca, Gil McVean). Will provide implementations for some pilot regions, plus some non-human examples, e.g. the MSP3.4 gene in P. falciparum.
+* Team-Oxford - (Phelim Bradley, Alexander Dilthey, Zamin Iqbal, Jerome Kelleher, Sorina Maciuca, Gil McVean). Will provide implementations for some pilot regions, plus some non-human examples, e.g. the MSP3.4 gene in P. falciparum.
 
 
 ##API Implementation Contributions
