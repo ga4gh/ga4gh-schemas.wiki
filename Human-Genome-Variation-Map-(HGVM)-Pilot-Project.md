@@ -17,6 +17,8 @@ https://github.com/nouyang-curoverse/GA4GH_regions), the FASTA files are named b
 
 She did not mirror the IMGT HLA contents ([which can be gotten here ](ftp://ftp.ebi.ac.uk/pub/databases/ipd/imgt/hla/fasta/)), even though that was requested on the minutes from the DWG meeting, due to [their policy](https://www.ebi.ac.uk/ipd/imgt/hla/licence.html).
 
+EDIT: Nancy's sequences seem to just cover the genes. Adam Novak has extracted the complete regions for the first three regions listed [here](http://hgwdev.soe.ucsc.edu/~anovak/hgvm/).
+
 ## Structure of the pilot (evolving)
 
 A [pull request](https://github.com/ga4gh/schemas/pull/238) describes the changes to the API that integrate a graph model of reference variation. The pull requests adds provisions to describe structural variations to the API for the first time, as well providing for a more general, and potentially cleaner model of (mono)-allelic variation. We anticipate this pull request being accepted very soon (proposed deadline is Friday 20th of January). 
