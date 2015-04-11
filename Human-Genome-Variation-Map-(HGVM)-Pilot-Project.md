@@ -17,7 +17,7 @@ https://github.com/nouyang-curoverse/GA4GH_regions), the FASTA files are named b
 
 She did not mirror the IMGT HLA contents ([which can be gotten here ](ftp://ftp.ebi.ac.uk/pub/databases/ipd/imgt/hla/fasta/)), even though that was requested on the minutes from the DWG meeting, due to [their policy](https://www.ebi.ac.uk/ipd/imgt/hla/licence.html).
 
-EDIT: Nancy's sequences seem to just cover the genes. Adam Novak has extracted the complete regions for the first three regions listed [here](http://hgwdev.soe.ucsc.edu/~anovak/hgvm/).
+EDIT: Nancy's sequences seem to just cover the genes within these regions. Adam Novak has extracted the complete set of contiguous alt and primary path sequences for the first three regions listed [here](http://hgwdev.soe.ucsc.edu/~anovak/hgvm/).
 
 ## Structure of the pilot (evolving)
 
