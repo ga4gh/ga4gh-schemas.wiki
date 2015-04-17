@@ -12,7 +12,7 @@ The project is starting with 5 pilot regions, which will be used to test approac
 
 We are using the GRCh38 Human assembly, and are including available alternative haplotype sequences.
 
-Full reference and alt haplotype sequences are [available from Adam Novak here](http://hgwdev.sdsc.edu/~anovak/hgvm/) for the MHC, KIR, and SMA regions. Sequences were extracted using [this script](https://github.com/adamnovak/sequence-graphs/blob/master/altRegions/fetchRegion.py).
+Full reference and alt haplotype sequences, extracted from GRCh38.p2, are [available from Adam Novak here](http://hgwdev.sdsc.edu/~anovak/hgvm/) for the MHC, KIR, and SMA regions. Sequences were extracted using [this script](https://github.com/adamnovak/sequence-graphs/blob/master/altRegions/fetchRegion.py).
 
 Per-gene sequences are available from [Nancy Ouyang at Curoverse here](https://workbench.qr1hi.arvadosapi.com/collections/download/qr1hi-4zz18-7zk4muy5grnaqpv/4qji0cfumh25dttlwteo6rj2b83z2b8vz1l0rja3uzo82bf3s/), collected using [the scripts and methodology described here](
 https://github.com/nouyang-curoverse/GA4GH_regions). FASTA files are named by gene name and ncbi gene id, e.g. BRCA1-672.fa. She did not mirror the IMGT HLA contents ([which can be gotten here ](ftp://ftp.ebi.ac.uk/pub/databases/ipd/imgt/hla/fasta/)), even though that was requested on the minutes from the DWG meeting, due to [their policy](https://www.ebi.ac.uk/ipd/imgt/hla/licence.html).
