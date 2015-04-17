@@ -4,20 +4,18 @@ The HGVM Pilot project aims to create a draft reference structure that represent
 
 The project is starting with 5 pilot regions, which will be used to test approaches at a scale more tractable than the complete human genome. The test regions are:
 
-1. Major Histocompatibility Complex (7 alt haps)
-2. Killer Cell Immunoglobulin-Like Receptor (KIR) Gene Cluster (30 alt haps)
+1. Major Histocompatibility Complex (8 alt haps)
+2. Killer Cell Immunoglobulin-Like Receptor (KIR) Gene Cluster (35 alt haps)
 3. Spinal Muscular Atrophy (SMA) locus (2 alt haps)
 4. BRCA1 locus (plus LRG sequence)
 5. BRCA2 locus (plus LRG sequence)
 
-We are using the GRCh38 Human assembly, and are including available alternative haplotype sequences. [Nancy Ouyang at Curoverse has curated the sequences here](https://workbench.qr1hi.arvadosapi.com/collections/download/qr1hi-4zz18-7zk4muy5grnaqpv/4qji0cfumh25dttlwteo6rj2b83z2b8vz1l0rja3uzo82bf3s/)
+We are using the GRCh38 Human assembly, and are including available alternative haplotype sequences.
 
-[The sequences were gathered as described (with scripts) here](
-https://github.com/nouyang-curoverse/GA4GH_regions), the FASTA files are named by gene name and ncbi gene id, e.g. BRCA1-672.fa)
+Full reference and alt haplotype sequences are [available from Adam Novak here](http://hgwdev.sdsc.edu/~anovak/hgvm/) for the MHC, KIR, and SMA regions. Sequences were extracted using [this script](https://github.com/adamnovak/sequence-graphs/blob/master/altRegions/fetchRegion.py).
 
-She did not mirror the IMGT HLA contents ([which can be gotten here ](ftp://ftp.ebi.ac.uk/pub/databases/ipd/imgt/hla/fasta/)), even though that was requested on the minutes from the DWG meeting, due to [their policy](https://www.ebi.ac.uk/ipd/imgt/hla/licence.html).
-
-EDIT: Nancy's sequences seem to just cover the genes within these regions. Adam Novak has extracted the complete set of contiguous alt and primary path sequences for the first three regions listed [here](http://hgwdev.soe.ucsc.edu/~anovak/hgvm/).
+Per-gene sequences are available from [Nancy Ouyang at Curoverse here](https://workbench.qr1hi.arvadosapi.com/collections/download/qr1hi-4zz18-7zk4muy5grnaqpv/4qji0cfumh25dttlwteo6rj2b83z2b8vz1l0rja3uzo82bf3s/), collected using [the scripts and methodology described here](
+https://github.com/nouyang-curoverse/GA4GH_regions). FASTA files are named by gene name and ncbi gene id, e.g. BRCA1-672.fa. She did not mirror the IMGT HLA contents ([which can be gotten here ](ftp://ftp.ebi.ac.uk/pub/databases/ipd/imgt/hla/fasta/)), even though that was requested on the minutes from the DWG meeting, due to [their policy](https://www.ebi.ac.uk/ipd/imgt/hla/licence.html).
 
 ## Structure of the pilot (evolving)
 
