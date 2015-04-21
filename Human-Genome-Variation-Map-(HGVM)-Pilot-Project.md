@@ -7,8 +7,8 @@ The project is starting with 5 pilot regions, which will be used to test approac
 1. Major Histocompatibility Complex (8 alt haps)
 2. Killer Cell Immunoglobulin-Like Receptor (KIR) Gene Cluster (35 alt haps)
 3. Spinal Muscular Atrophy (SMA) locus (2 alt haps)
-4. BRCA1 locus (plus LRG sequence)
-5. BRCA2 locus (plus LRG sequence)
+4. BRCA1 locus (reference, CHM1 mole, and LRG sequences)
+5. BRCA2 locus (reference, CHM1 mole, and LRG sequences)
 
 We are using the GRCh38 Human assembly, and are including available alternative haplotype sequences.
 
