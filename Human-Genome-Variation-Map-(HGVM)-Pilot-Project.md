@@ -2,19 +2,22 @@ The HGVM Pilot project aims to create a draft reference structure that represent
 
 ## Pilot Test Data
 
-The project is starting with 5 pilot regions, which will be used to test approaches at a scale more tractable than the complete human genome. The test regions are:
+The project is starting with 6 pilot regions, which will be used to test approaches at a scale more tractable than the complete human genome. The test regions are:
 
 1. Major Histocompatibility Complex (8 alt haps)
 2. Killer Cell Immunoglobulin-Like Receptor (KIR) Gene Cluster (35 alt haps)
 3. Spinal Muscular Atrophy (SMA) locus (2 alt haps)
 4. BRCA1 locus (reference, CHM1 mole, and LRG sequences)
 5. BRCA2 locus (reference, CHM1 mole, and LRG sequences)
+6. X chromosome centromere (CENX) reference repeat unit and reads
 
 We are using the GRCh38 Human assembly, and are including available alternative haplotype sequences.
 
-Full reference and alt haplotype sequences, extracted from GRCh38.p2, are [available from Adam Novak here](http://hgwdev.sdsc.edu/~anovak/hgvm/) all regions. Each region corresponds to a directory, and within that directory there is one "ref.fa" with the clipped-out GRCh38.p2 primary path sequence for the region (assigned FASTA ID "ref"), and a number of FASTAs with filenames and record IDs bearing the GI numbers of alternate sequences. MHC, SMA, and KIR sequences were extracted using [this script](https://github.com/adamnovak/sequence-graphs/blob/cb56af63a17da284d53cffd2069a582e1ece0b4a/altRegions/fetchRegion.py). BRCA1 and BRCA2 sequences (including the LRG sequences) were obtained using Nancy Ouyang's script below, and formatted using [this script](https://github.com/adamnovak/sequence-graphs/blob/cb56af63a17da284d53cffd2069a582e1ece0b4a/altRegions/explodeGiFasta.py).
+Full reference and alt haplotype sequences are [available from Adam Novak here](http://hgwdev.sdsc.edu/~anovak/hgvm/) all regions. For the first 5 regions, each region corresponds to a directory, and within that directory there is one `ref.fa` with the clipped-out GRCh38.p2 primary path sequence for the region (assigned FASTA ID "ref"), and a number of FASTAs with filenames and record IDs bearing the GI numbers of alternate sequences. MHC, SMA, and KIR sequences were extracted using [this script](https://github.com/adamnovak/sequence-graphs/blob/cb56af63a17da284d53cffd2069a582e1ece0b4a/altRegions/fetchRegion.py). BRCA1 and BRCA2 sequences (including the LRG sequences) were obtained using Nancy Ouyang's script below, and formatted using [this script](https://github.com/adamnovak/sequence-graphs/blob/cb56af63a17da284d53cffd2069a582e1ece0b4a/altRegions/explodeGiFasta.py).
 
-Per-gene sequences are available from [Nancy Ouyang at Curoverse here](https://workbench.qr1hi.arvadosapi.com/collections/download/qr1hi-4zz18-7zk4muy5grnaqpv/4qji0cfumh25dttlwteo6rj2b83z2b8vz1l0rja3uzo82bf3s/), collected using [the scripts and methodology described here](
+The CENX data has been provided by Karen Miga, and is in a slightly different format: `ref.fa` contains a the reference repeat unit, "DXZ1", with its FASTA ID set to `ref`, while `reads.fa` contains several independent read sequences from repeats in the region in question. The format is different because there are a few thousand reads, and each could not be realistically presented in its own file.
+
+Per-gene sequences for the first 5 regions are available from [Nancy Ouyang at Curoverse here](https://workbench.qr1hi.arvadosapi.com/collections/download/qr1hi-4zz18-7zk4muy5grnaqpv/4qji0cfumh25dttlwteo6rj2b83z2b8vz1l0rja3uzo82bf3s/), collected using [the scripts and methodology described here](
 https://github.com/nouyang-curoverse/GA4GH_regions). FASTA files are named by gene name and ncbi gene id, e.g. BRCA1-672.fa. She did not mirror the IMGT HLA contents ([which can be gotten here ](ftp://ftp.ebi.ac.uk/pub/databases/ipd/imgt/hla/fasta/)), even though that was requested on the minutes from the DWG meeting, due to [their policy](https://www.ebi.ac.uk/ipd/imgt/hla/licence.html).
 
 ## Structure of the pilot (evolving)
