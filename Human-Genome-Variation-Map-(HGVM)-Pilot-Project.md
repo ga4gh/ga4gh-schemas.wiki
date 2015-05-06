@@ -42,10 +42,19 @@ At the end of the pilot people who have made a contribution to any of these thre
 
 ##Graph Format
 
-To represent a graph in the GA4GH reference server it must be converted into a SQLite based format, from which the server serves. The format is described [here](https://github.com/macieksmuga/server/blob/graphproto2/tests/data/graphs/graphSQL_v023.sql). It closely reflects the AVRO schema present in the GA4GH API. An example graph in this format is shown [here]
-(https://github.com/macieksmuga/server/blob/graphproto2/tests/data/graphs/graphData_v023.sql). 
+To represent a graph in the GA4GH reference server it must be converted into a SQLite based format, from which the server serves. The format is described [here](https://github.com/ga4gh/server/blob/graph/tests/data/graphs/graphSQL_v023.sql). It closely reflects the AVRO schema present in the GA4GH API. An example graph in this format is shown [here]
+(https://github.com/ga4gh/server/blob/graph/tests/data/graphs/graphData_v023.sql). 
 
-TODO: ADD A MORE COMPLETE TUTORIAL ON BRINGING UP THE REFERENCE GRAPH SERVER.
+Note that for the purposes of the pilot, all sequences and joins can be reported as part of a single ReferenceSet or VariantSet. All declared CallSets are part of that one VariantSet, each CallSet representing a single original sequence used to generate the graph.
+Then, we can map that CallSet to its corresponding Allele by looking for the unique AlleleCall with ploidy equal to 1. 
+
+The provided [example dataset](https://github.com/ga4gh/server/blob/graph/tests/data/graphs/graphData_v023.sql) demonstrates this kind of setup. 
+
+Thus, the following will not be expected of datasets provided for the pilot:
+- multiple reference/variant sets
+- allele calls with ploidy > 1
+
+
 
 ##Time-line
 
