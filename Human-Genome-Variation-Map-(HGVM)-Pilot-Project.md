@@ -42,7 +42,10 @@ At the end of the pilot people who have made a contribution to any of these thre
 
 ##Graph Format
 
-Maciek to insert here
+To represent a graph in the GA4GH reference server it must be converted into a SQLite based format, from which the server serves. The format is described [here](https://github.com/macieksmuga/server/blob/graphproto2/tests/data/graphs/graphSQL_v023.sql). It closely reflects the AVRO schema present in the GA4GH API. An example graph in this format is shown [here]
+(https://github.com/macieksmuga/server/blob/graphproto2/tests/data/graphs/graphData_v023.sql). 
+
+TODO: ADD A MORE COMPLETE TUTORIAL ON BRINGING UP THE REFERENCE GRAPH SERVER.
 
 ##Time-line
 
@@ -58,7 +61,7 @@ After the 2nd round of submissions we anticipate working iteratively toward a pu
 
 ###Graph Contributors
 
-* Team-UCSC (Adam Novak, Maciek Smuga-Otto, Glenn Hickey, Benedict Paten, David Haussler). Will provide implementations for all pilot regions. Plans to provide 2 different implementations. One based upon the [Cactus multiple sequence aligner](https://github.com/glennhickey/progressiveCactus), and one based upon the [context-based mapping scheme](http://arxiv.org/pdf/1501.04128v1.pdf) that we call Camel (sticking with the desert theme).
+* Team-UCSC (Adam Novak, Maciek Smuga-Otto, Glenn Hickey, Benedict Paten, Karen Miga, David Haussler). Will provide implementations for all pilot regions. Plans to provide 2 different implementations for five of the regions. One based upon the [Cactus multiple sequence aligner](https://github.com/glennhickey/progressiveCactus), and one based upon the [context-based mapping scheme](http://arxiv.org/pdf/1501.04128v1.pdf) that we call Camel (sticking with the desert theme). For the CENX region will provide a graph built by Karen Miga.
 * Team-Hinx - (Erik Garrison @Sanger) Will provide implementations for all pilot regions using the variation graph assembler/aligner [vg](https://github.com/ekg/vg).
 * Team-BDG - (Frank Nothaft @ Berkeley) will provide implementations for parts 2,3 for all pilot regions using the [avocado](https://github.com/bigdatagenomics/avocado) assembler.
 * Team-Oxford - (Phelim Bradley, Alexander Dilthey, Zamin Iqbal, Jerome Kelleher, Sorina Maciuca, Gil McVean). Will provide implementations for some pilot regions, plus some non-human examples, e.g. the MSP3.4 gene in P. falciparum.
