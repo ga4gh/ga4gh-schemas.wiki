@@ -13,9 +13,11 @@ The project is starting with **6 pilot regions**, which will be used to test app
 
 We are using the GRCh38 Human assembly, and are including available alternative haplotype sequences.
 
-**Full reference and alt haplotype sequences are [available from Adam Novak here](http://hgwdev.sdsc.edu/~anovak/hgvm/) for all regions. These are the sequences that should be used in building test graphs** For the first 5 regions, each region corresponds to a directory, and within that directory there is one `ref.fa` with the clipped-out GRCh38.p2 primary path sequence for the region (assigned FASTA ID "ref"), and a number of FASTAs with filenames and record IDs bearing the GI numbers of alternate sequences. 
+**Full reference and alt haplotype sequences are [available from Adam Novak here](http://hgwdev.sdsc.edu/~anovak/hgvm/) for all regions. These are the sequences that should be used in building test graphs.** 
 
 ### Pilot Test Data Details
+
+For the first 5 regions, each region corresponds to a directory, and within that directory there is one `ref.fa` with the clipped-out GRCh38.p2 primary path sequence for the region (assigned FASTA ID "ref"), and a number of FASTAs with filenames and record IDs bearing the GI numbers of alternate sequences. 
 
 MHC, SMA, and KIR sequences were extracted using [this script](https://github.com/adamnovak/sequence-graphs/blob/cb56af63a17da284d53cffd2069a582e1ece0b4a/altRegions/fetchRegion.py). BRCA1 and BRCA2 sequences (including the LRG sequences) were obtained using Nancy Ouyang's script below, and formatted using [this script](https://github.com/adamnovak/sequence-graphs/blob/cb56af63a17da284d53cffd2069a582e1ece0b4a/altRegions/explodeGiFasta.py).
 
@@ -30,7 +32,7 @@ The GA4GH API now supports a graph model of the reference in which variations ca
 
 Currently the plan for the pilot has three parts. Signup for contributions is below. 
 
-1. An implementation of the GA4GH API incorporating the graph model. This has been developed on the [reference server implementation](https://github.com/ga4gh/server). This is being lead by the reference server team (see below). 
+1. An implementation of the GA4GH API incorporating the graph model. This has been developed on the [reference server implementation](https://github.com/ga4gh/server). This is being lead by the reference server team (see below). The implementation effort should complete all necessary end-points for the evaluation by the end of May 2015.
 
 2. The construction of a set of graph implementations, each represented by the GA4GH API. These will be provided by community members. Either the implementor can create their own implementation of the GA4GH API serving their graph, or they can use the reference server implementation developed by (1). The data format to create a graph genome within the reference server is described below (see Graph Format). For groups unable to host their own server, UCSC will host the server upon request.
 
@@ -44,15 +46,13 @@ Maciek to insert here
 
 ##Time-line
 
-Due to the exploratory and ambitious nature of the pilot, we propose to have two rounds of evaluation. In the first prototypes will be submitted and evaluated by the group informally without wider sharing - there should be no problem in submitting experimental graphs, in the second round the submitted graphs will be evaluated for publication. The timeline is as follows:
+Due to the exploratory and ambitious nature of the pilot, we propose to have two rounds of evaluation. In the first prototypes will be submitted and evaluated by the group informally without wider sharing - there should be no problem in submitting experimental graphs. In the second round the submitted graphs will be evaluated for publication. The timeline is as follows:
 
-1. Submission of 1st round prototype graphs - 1st of June 2015
-2. Completion of evaluations of 1st round of prototype graphs - 22nd of June 2015 (Monday before call).
-3. Submission of 2nd round prototype graphs - 15th of July 2015 
+1. Submission of 1st round prototype graphs - **1st of June 2015**
+2. Completion of evaluations of 1st round of prototype graphs - **22nd of June 2015** (Monday before call).
+3. Submission of 2nd round prototype graphs - **15th of July 2015** 
 
-After the 2nd round of submissions we anticipate working iteratively toward a publication targeted for September.
-
-Initial submissions 
+After the 2nd round of submissions we anticipate working iteratively toward a publication targeted for September 2015.
 
 ##Contributors to the pilot (signup below!)
 
