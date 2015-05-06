@@ -32,7 +32,7 @@ The GA4GH API now supports a graph model of the reference in which variations ca
 
 Currently the plan for the pilot has three parts. Signup for contributions is below. 
 
-1. An implementation of the GA4GH API incorporating the graph model. This has been developed on the [reference server implementation](https://github.com/ga4gh/server). This is being lead by the reference server team (see below). The implementation effort should complete all necessary end-points for the evaluation by the end of May 2015.
+1. An implementation of the GA4GH API incorporating the graph model. A minimal graph server is being developed [as a branch of the GA4GH reference server](https://github.com/ga4gh/server/tree/graph). This is being lead by the reference server team (see below). The implementation effort should complete all necessary end-points for the evaluation by the end of May 2015.
 
 2. The construction of a set of graph implementations, each represented by the GA4GH API. These will be provided by community members. Either the implementor can create their own implementation of the GA4GH API serving their graph, or they can use the reference server implementation developed by (1). The data format to create a graph genome within the reference server is described below (see Graph Format). For groups unable to host their own server, UCSC will host the server upon request.
 
