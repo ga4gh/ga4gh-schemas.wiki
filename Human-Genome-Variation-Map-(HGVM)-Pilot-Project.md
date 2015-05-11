@@ -23,7 +23,7 @@ MHC, SMA, and KIR sequences were extracted using [this script](https://github.co
 
 The CENX data has been provided by Karen Miga, and is in a slightly different format: `ref.fa` contains a the reference repeat unit, "DXZ1", with its FASTA ID set to `ref`, while `reads.fa` contains several independent read sequences from repeats in the region in question. The format is different because there are a few thousand reads, and each could not be realistically presented in its own file.
 
-Per-gene sequences for the first 5 regions are available from [Nancy Ouyang at Curoverse here](https://workbench.qr1hi.arvadosapi.com/collections/download/qr1hi-4zz18-7zk4muy5grnaqpv/4qji0cfumh25dttlwteo6rj2b83z2b8vz1l0rja3uzo82bf3s/), collected using [the scripts and methodology described here](
+Per-gene sequences for the first 5 regions are available from [Nancy Ouyang at Curoverse here](https://workbench.qr1hi.arvadosapi.com/collections/qr1hi-4zz18-7zk4muy5grnaqpv), collected using [the scripts and methodology described here](
 https://github.com/nouyang-curoverse/GA4GH_regions). FASTA files are named by gene name and ncbi gene id, e.g. BRCA1-672.fa. She did not mirror the IMGT HLA contents ([which can be gotten here ](ftp://ftp.ebi.ac.uk/pub/databases/ipd/imgt/hla/fasta/)), even though that was requested on the minutes from the DWG meeting, due to [their policy](https://www.ebi.ac.uk/ipd/imgt/hla/licence.html).
 
 # Structure of the pilot 
