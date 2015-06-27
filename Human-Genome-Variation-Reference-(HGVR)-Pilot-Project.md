@@ -1,4 +1,18 @@
-The HGVM Pilot project aims to create a draft reference structure that represents all “common” genetic variation, providing a means to stably name and canonically identify each variant. It aims to demonstrate such a structure can be used to improve upon current standard methods in genomics and create new ones. It is being run by members of the reference-variation GA4GH task team, and is discussed on their regular biweekly calls. To join please contact @benedictpaten or @skeenan.  
+The HGVR Pilot project aims to create a draft reference structure that represents all “common” genetic variation, providing a means to stably name and canonically identify each variant. It aims to demonstrate such a structure can be used to improve upon current standard methods in genomics and create new ones. It is being run by members of the reference-variation GA4GH task team, and is discussed on their regular biweekly calls. To join please contact @benedictpaten or @skeenan.  
+
+# Submission Guidelines
+
+## Submitting Graphs
+
+Please produce, for each of the pilot regions you are contributing, a GA4GH data set, containing the following:
+
+1. A ReferenceSet, containing References, Sequences, and Joins describing your graph topology.
+
+2. One VariantSet for each of the reference and alternate sequences in the [Pilot Test Data](#Pilot-Test-Data) for the pilot. Each VariantSet should contain exactly one Allele, and reference (TODO: how?) the **exact FASTA ID of a Pilot Test Data sequence**. That Allele should trace, in the graph, a path that is **base-for-base identical** to the test data sequence it corresponds to, giving an embedding of that sequence in the graph. **It is critical that these paths be specified and that they correspond to the test data sequences, as the relationships between these paths in the graph are analyzed by the downstream evaluations.**
+
+This data set may be provided in the form of either a GA4GH graph schemas compatible API endpoint, or as an [SQL database](Graph-Format).
+
+All graph submissions should be [added below as a download or API endpoint link](Graph-Contributors).
 
 # Pilot Test Data
 
@@ -43,7 +57,7 @@ At the end of the pilot people who have made a contribution to any of these thre
 ##Graph Format
 
 To represent a graph in the GA4GH reference server it must be converted into a SQLite based format, from which the server serves. The format is described [here](https://github.com/ga4gh/server/blob/graph/tests/data/graphs/graphSQL_v023.sql). It closely reflects the AVRO schema present in the GA4GH API. An example graph in this format is shown [here]
-(https://github.com/ga4gh/server/blob/graph/tests/data/graphs/graphData_v023.sql). 
+(https://github.com/ga4gh/server/blob/graph/tests/data/graphs/graphData_v023.sql).
 
 Note that for the purposes of the pilot, all sequences and joins can be reported as part of a single ReferenceSet or VariantSet. All declared CallSets are part of that one VariantSet, each CallSet representing a single original sequence used to generate the graph.
 Then, we can map that CallSet to its corresponding Allele by looking for the unique AlleleCall with ploidy equal to 1. 
