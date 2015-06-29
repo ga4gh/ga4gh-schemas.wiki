@@ -12,7 +12,7 @@ Please produce, for each of the pilot regions you are contributing, a GA4GH data
 
 This data set may be provided in the form of either a GA4GH graph schemas compatible API endpoint, or as an [SQL database](#graph-format).
 
-All graph submissions should be [added below as a download or API endpoint link](#graph-contributors).
+All graph submissions should be [added below as a download or API endpoint link](#graph-contributors), or submitted to @benedictpaten directly.
 
 # Pilot Test Data
 
