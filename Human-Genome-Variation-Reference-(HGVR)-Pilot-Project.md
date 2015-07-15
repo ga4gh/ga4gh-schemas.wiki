@@ -27,7 +27,7 @@ The project is starting with **6 pilot regions**, which will be used to test app
 
 We are using the GRCh38 Human assembly, and are including available alternative haplotype sequences.
 
-**Full reference and alt haplotype sequences are [available from Adam Novak here](http://hgwdev.sdsc.edu/~anovak/hgvm/) for all regions. These are the sequences that should be used in building test graphs.** 
+**Full reference and alt haplotype sequences are [available from Adam Novak here](http://hgwdev.sdsc.edu/~anovak/hgvm/) or [as an archive here](http://hgwdev.sdsc.edu/%7Eanovak/hgvm/hgvm.tar.gz) for all regions. These are the sequences that should be used in building test graphs.** 
 
 ### Pilot Test Data Details
 
