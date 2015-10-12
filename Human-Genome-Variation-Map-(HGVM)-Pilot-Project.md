@@ -88,7 +88,7 @@ After the 2nd round of submissions we anticipate working iteratively toward a pu
 * Team-Hinx - (Erik Garrison @Sanger) Will provide implementations for all pilot regions using the variation graph assembler/aligner [vg](https://github.com/ekg/vg).
 * Team-BDG - (Frank Nothaft @ Berkeley) will provide implementations for parts 2,3 for all pilot regions using the [avocado](https://github.com/bigdatagenomics/avocado) assembler.
 * Team-Oxford - (Phelim Bradley, Alexander Dilthey, Zamin Iqbal, Jerome Kelleher, Sorina Maciuca, Gil McVean). Will provide implementations for some pilot regions, plus some non-human examples, e.g. the MSP3.4 gene in P. falciparum.
-* Team-Curoverse - (Abram Connelly, Sarah Guthrie, Nancy Ouyang, Jiayong Li, Alexander (Sasha) Wait Zaranek.)  Graphs for the BRCA1 and BRCA2 regions.  Part of [Arvados Lightning] (https://github.com/curoverse/lightning).    
+* Team-Curoverse - (Abram Connelly, Sarah Guthrie, Nancy Ouyang, Jiayong Li, Alexander (Sasha) Wait Zaranek.)  Graphs for the BRCA1 and BRCA2 regions. [Interactive visualization of BRCA1/2 using tiling method] (http://science.curoverse.com/tiling/brca/pgp-graph); [Youtube summary](https://www.youtube.com/watch?v=NIvIwZoLH0M).
 
 
 ###API Implementation Contributions
@@ -99,6 +99,7 @@ After the 2nd round of submissions we anticipate working iteratively toward a pu
 
 * Team-UCSC - a comparison of the underlying alignments of the sequences composed within the reference graph. 
 * Team-UCSC - a side graph comparison methodology devised by David Haussler, described [here](https://docs.google.com/document/d/1juz14H-gMjL0Tqi9BWj_NPJPH4l1XIKy_9YCXbjsPoI/edit?pli=1#).
+* Team-Curoverse -a suggestion for a new metric described [here] (https://docs.google.com/document/d/1-rovgZK1gwxYOly5Qvo5jM3rd9SoRCNZieHP6fKHd0M/edit?usp=sharing)
 
 ##Relevant Publications
 
@@ -112,6 +113,6 @@ Members of the group have been developing some theory and prototypes relevant to
 [Dilthey, Cox, Iqbal, Nelson, McVean paper describing applications of a graph-based reference structure to inference in the MHC]
 (http://biorxiv.org/content/early/2014/07/08/006973)
 
-[Guthrie, Connelly, Zaranek et. al pre-print describing tiling the genome into consistently named subsequences, thus enabling precision medicine and machine learning]
-(https://dx.doi.org/10.7287/peerj.preprints.1426v1); [youtube summary](https://www.youtube.com/watch?v=NIvIwZoLH0M); [interactive visualization of BRCA1/2 using tiling method](http://science.curoverse.com/tiling/brca/pgp-graph)
+[Guthrie, Connelly, et. al paper describing tiling approach in 680 public whole genomes]
+(https://dx.doi.org/10.7287/peerj.preprints.1426v1)
 
