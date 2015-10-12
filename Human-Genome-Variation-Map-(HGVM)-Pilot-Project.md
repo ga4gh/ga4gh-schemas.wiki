@@ -110,3 +110,7 @@ Members of the group have been developing some theory and prototypes relevant to
 
 [Dilthey, Cox, Iqbal, Nelson, McVean paper describing applications of a graph-based reference structure to inference in the MHC]
 (http://biorxiv.org/content/early/2014/07/08/006973)
+
+[Guthrie, Connelly, Zaranek et. al pre-print describing tiling the genome into consistently named subsequences, thus enabling precision medicine and machine learning]
+(https://dx.doi.org/10.7287/peerj.preprints.1426v1) [youtube](https://www.youtube.com/watch?v=NIvIwZoLH0M) [project online](http://science.curoverse.com/tiling/brca/pgp-graph)
+
