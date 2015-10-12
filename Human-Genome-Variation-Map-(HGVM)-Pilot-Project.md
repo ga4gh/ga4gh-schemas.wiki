@@ -88,7 +88,7 @@ After the 2nd round of submissions we anticipate working iteratively toward a pu
 * Team-Hinx - (Erik Garrison @Sanger) Will provide implementations for all pilot regions using the variation graph assembler/aligner [vg](https://github.com/ekg/vg).
 * Team-BDG - (Frank Nothaft @ Berkeley) will provide implementations for parts 2,3 for all pilot regions using the [avocado](https://github.com/bigdatagenomics/avocado) assembler.
 * Team-Oxford - (Phelim Bradley, Alexander Dilthey, Zamin Iqbal, Jerome Kelleher, Sorina Maciuca, Gil McVean). Will provide implementations for some pilot regions, plus some non-human examples, e.g. the MSP3.4 gene in P. falciparum.
-* Team-Curoverse - (Abram Conneley, Sarah Guthrie, Nancy Ouyang, Jiayong Li, Sasha Zaranek.)  Graphs for the BRCA1 and BRCA2 regions.  Part of [Arvados Lightning] (https://github.com/curoverse/lightning).    
+* Team-Curoverse - (Abram Connelly, Sarah Guthrie, Nancy Ouyang, Jiayong Li, Alexander (Sasha) Wait Zaranek.)  Graphs for the BRCA1 and BRCA2 regions.  Part of [Arvados Lightning] (https://github.com/curoverse/lightning).    
 
 
 ###API Implementation Contributions
