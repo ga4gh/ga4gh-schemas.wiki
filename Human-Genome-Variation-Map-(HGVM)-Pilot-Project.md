@@ -8,7 +8,7 @@ Please produce, for each of the pilot regions you are contributing, a GA4GH data
 
 1. A ReferenceSet, containing References, Sequences, and Joins describing your graph topology.
 
-2. One VariantSet for each of the reference and alternate sequences in the [Pilot Test Data](#pilot-test-data) for the pilot. Each VariantSet should contain exactly one Allele, and reference, via the Allele's name field, the **exact FASTA ID of a Pilot Test Data sequence**. That Allele should trace, in the graph, a path that is **base-for-base identical** to the test data sequence it corresponds to, giving an embedding of that sequence in the graph. **It is critical that these paths be specified and that they correspond to the test data sequences, as the relationships between these paths in the graph are analyzed by the downstream evaluations.**
+2. One VariantSet for each of the reference and alternate sequences in the [Pilot Test Data](#pilot-test-data) for the pilot. Each VariantSet should contain exactly one Allele, and reference, via the Allele's name field, the **exact FASTA ID of a Pilot Test Data sequence**. That Allele should trace, in the graph, a path that is **base-for-base identical** to the test data sequence it corresponds to, giving an embedding of that sequence in the graph. **It is critical that these paths be specified and that they correspond to the test data sequences, as the relationships between these paths in the graph are analyzed by the downstream evaluations.**. Once again, **the sequences traced out by the paths should be base-for-base identical to, and oriented the same as, the provided input sequences**.
 
 This data set may be provided in the form of either a GA4GH graph schemas compatible API endpoint, or as an [SQL database](#graph-format).
 
