@@ -4,12 +4,12 @@ _For informal discussion and fleshing-out of use cases only. Please transfer all
 
 Pages will be created as needed for the following categories:
 
-* Use cases for discovery of data
-* Use cases for federation of servers
-* Use cases for reads
-* Use cases for variants and variant annotations
-* Use cases for genomic reference data and annotation metadata (sequence annotations)
-* Use cases for RNA Sequencing and quantification 
-* Use cases for clinical data and metadata integration and queries
-* Miscellaneous use cases not otherwise captured above
+* [[Use cases for discovery of data]]
+* [[Use cases for federation of servers]]
+* [[Use cases for reads]]
+* [[Use cases for variants and variant annotations]]
+* [[Use cases for genomic reference data and annotation metadata (sequence annotations)]]
+* [[Use cases for RNA Sequencing and quantification]]
+* [[Use cases for clinical data and metadata integration and queries]]
+* [[Miscellaneous use cases not otherwise captured above]]
 
