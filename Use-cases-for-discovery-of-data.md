@@ -1,0 +1,1 @@
+I expect to be able to inquire about the presence of a datum without receiving the content of that datum.
