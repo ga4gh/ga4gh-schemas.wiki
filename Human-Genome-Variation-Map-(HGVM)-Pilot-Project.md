@@ -18,16 +18,16 @@ All graph submissions should be [added below as a download or API endpoint link]
 
 The project is starting with **6 pilot regions**, which will be used to test approaches at a scale more tractable than the complete human genome. The test regions are:
 
-1. Major Histocompatibility Complex (8 alt haps)
-2. Killer Cell Immunoglobulin-Like Receptor (KIR) Gene Cluster (35 alt haps)
-3. Spinal Muscular Atrophy (SMA) locus (2 alt haps)
-4. BRCA1 locus (reference, CHM1 mole, and LRG sequences)
-5. BRCA2 locus (reference, CHM1 mole, and LRG sequences)
+1. Major Histocompatibility Complex (8 alt haps): chr6:28510119-33480577
+2. Killer Cell Immunoglobulin-Like Receptor (KIR) Gene Cluster (35 alt haps): chr19:54025633-55084318
+3. Spinal Muscular Atrophy (SMA) locus (2 alt haps): chr5:69216818-71614443
+4. BRCA1 locus (reference, CHM1 mole, and LRG sequences): chr17:43044293-43125482
+5. BRCA2 locus (reference, CHM1 mole, and LRG sequences): chr13:32314860-32399849
 6. X chromosome centromere (CENX) reference repeat unit and reads
 
 We are using the GRCh38 Human assembly, and are including available alternative haplotype sequences.
 
-**Full reference and alt haplotype sequences are [available from Adam Novak here](http://hgwdev.sdsc.edu/~anovak/hgvm/) or [as an archive here](http://hgwdev.sdsc.edu/%7Eanovak/hgvm/hgvm.tar.gz) for all regions.** You can use any data you want to build your graph, but some evaluations are looking for paths in the graph named for (and spelling out) the sequences provided here.
+**Full reference and alt haplotype sequences are [available from Adam Novak here](http://hgwdev.sdsc.edu/~anovak/hgvm/) or [as an archive here](http://hgwdev.sdsc.edu/%7Eanovak/hgvm/hgvm.tar.gz) for all regions.** You can use any data you want to build your graph, but some evaluations are looking for paths in the graph named for (and spelling out) the sequences provided here. If you do use the provided data, ignore the end coordinates given in the FASTA headers; they do not actually reflect the end coordinates of the provided sequences.
 
 ### Pilot Test Data Details
 
